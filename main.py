@@ -7,6 +7,9 @@ and also prints it to stdout.
 
 import os
 
+# The call: BTC reclaims $50,000 as dip-buyers hold the $48,000 level
+# after the Fed's 25-basis-point hike. The close is set just above the
+# round number, inside the day's $48,900-$51,100 range.
 SENTENCE = "BTC closes tomorrow at $50,250, reclaiming $50,000 as dip-buyers defend the $48,000 level after the Fed's 25-basis-point hike."
 
 
